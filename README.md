@@ -29,7 +29,6 @@
 - [Risk Assessment](#-risk-assessment)
 - [Security Recommendations](#-security-recommendations)
 - [Technical Skills](#-technical-skills)
-- [Repository Structure](#-repository-structure)
 - [Conclusion](#-conclusion)
 - [Disclaimer](#-disclaimer)
 
