@@ -15,8 +15,6 @@
 | 🏥 Case Study | Mediroza General Hospital |
 | 🔍 Assessment Type | Black-Box Penetration Testing |
 | 📅 Documentation Date | 29 November 2026 |
-| 💻 GitHub | [Parusharam-maverick](https://github.com/Parusharam-maverick) |
-| 📄 Reference Assessment Author | Kawtar MIRIDI |
 
 ---
 
