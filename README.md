@@ -335,38 +335,6 @@ the impact of cybersecurity vulnerabilities.
 
 ---
 
-## 📁 Repository Structure
-
-Suggested repository organisation:
-
-```text
-NetworkWalks-Week4-Pentest/
-│
-├── README.md
-│
-├── report/
-│   └── sanitized_assessment_report.pdf
-│
-├── screenshots/
-│   ├── 01-reconnaissance/
-│   ├── 02-content-discovery/
-│   ├── 03-authentication-security/
-│   ├── 04-document-security/
-│   ├── 05-data-exposure/
-│   └── 06-validation/
-│
-├── scripts/
-│   └── validation.py
-│
-└── documentation/
-    └── remediation.md
-```
-
-Only publish sanitised evidence and files that you are authorised
-to distribute.
-
----
-
 ## 📚 Learning Outcomes
 
 This cybersecurity case study demonstrates the importance of:
@@ -406,33 +374,6 @@ are essential for maintaining a strong cybersecurity posture.
 
 💻 Interests: Artificial Intelligence, Machine Learning,
 Cybersecurity, Software Engineering and Automation.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Parusharam--maverick-black?logo=github)](https://github.com/Parusharam-maverick)
-
----
-
-## 📖 Acknowledgement
-
-- NetworkWalks Cybersecurity Training Program.
-- Original reference assessment by Kawtar MIRIDI.
-- Open-source cybersecurity tools and communities.
-
----
-
-## ⚠️ Disclaimer
-
-This repository is intended strictly for educational, research,
-and defensive cybersecurity purposes.
-
-The reference findings are not presented as independently verified
-personal testing results.
-
-Never perform penetration testing against any system without explicit
-prior written authorisation from its owner.
-
-Confidential medical records, personal information, passwords,
-database contents, and unredacted sensitive evidence must not be
-published in this repository.
 
 ---
 
